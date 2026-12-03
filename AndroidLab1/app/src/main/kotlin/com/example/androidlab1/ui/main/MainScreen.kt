@@ -1,3 +1,5 @@
+//Com
+
 package com.example.androidlab1.ui.main
 
 import androidx.compose.foundation.layout.Arrangement
